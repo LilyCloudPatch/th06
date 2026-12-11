@@ -1,0 +1,519 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th06_102h",
+  "resource": "lilypatch/th06/diagnostics",
+  "entries": {
+    "th06_error_two_instances": {
+      "original_lines": [
+        "二つは起動できません\n"
+      ],
+      "translated_lines": [
+        "不能双开\n"
+      ]
+    },
+    "th06_log_header": {
+      "original_lines": [
+        "東方動作記録 --------------------------------------------- \n"
+      ],
+      "translated_lines": [
+        "东方运行记录 --------------------------------------------- \n"
+      ]
+    },
+    "th06_log_tl_hal": {
+      "original_lines": [
+        "T&L HAL で動作しま～す\n"
+      ],
+      "translated_lines": [
+        "使用 T&L HAL 运～行\n"
+      ]
+    },
+    "th06_log_directsound_init": {
+      "original_lines": [
+        "DirectSound は正常に初期化されました\n"
+      ],
+      "translated_lines": [
+        "DirectSound 已正常初始化\n"
+      ]
+    },
+    "th06_log_no_gamepad": {
+      "original_lines": [
+        "使えるパッドが存在しないようです、残念\n"
+      ],
+      "translated_lines": [
+        "很遗憾，找不到可以使用的手柄\n"
+      ]
+    },
+    "th06_log_valid_pad": {
+      "original_lines": [
+        "有効なパッドを発見しました\n"
+      ],
+      "translated_lines": [
+        "发现了有效的手柄\n"
+      ]
+    },
+    "th06_log_unable_to_read_file": {
+      "original_lines": [
+        "%sが読み込めないです。\n"
+      ],
+      "translated_lines": [
+        "无法读取 %s。\n"
+      ]
+    },
+    "th06_log_directinput_init": {
+      "original_lines": [
+        "DirectInput は正常に初期化されました\n"
+      ],
+      "translated_lines": [
+        "DirectInput 已正常初始化\n"
+      ]
+    },
+    "th06_log_sound_file_read_error": {
+      "original_lines": [
+        "error : Sound ファイルが読み込めない データを確認 %s\n"
+      ],
+      "translated_lines": [
+        "错误：无法读取音效文件 请检查数据 %s\n"
+      ]
+    },
+    "th06_log_sprite_read_error": {
+      "original_lines": [
+        "スプライトアニメ %s が読み込めません。データが失われてるか壊れています\n"
+      ],
+      "translated_lines": [
+        "无法读取贴图动画 %s。数据丢失或损坏\n"
+      ]
+    },
+    "th06_log_texture_read_error": {
+      "original_lines": [
+        "テクスチャ %s が読み込めません。データが失われてるか壊れています\n"
+      ],
+      "translated_lines": [
+        "无法读取纹理 %s。数据丢失或损坏\n"
+      ]
+    },
+    "th06_log_export_failure": {
+      "original_lines": [
+        "ファイルが書き出せません %s\n"
+      ],
+      "translated_lines": [
+        "无法创建文档 %s\n"
+      ]
+    },
+    "th06_log_read_only_full_disk": {
+      "original_lines": [
+        "フォルダが書込み禁止属性になっているか、ディスクがいっぱいいっぱいになってませんか？\n"
+      ],
+      "translated_lines": [
+        "文件夹被设置成只读属性了吗？硬盘满满的了吗？\n"
+      ]
+    },
+    "th06_log_reinit_corrupt_config": {
+      "original_lines": [
+        "コンフィグデータが破壊されていたので再初期化しました\n"
+      ],
+      "translated_lines": [
+        "Config档案损坏，所以再次初始化了\n"
+      ]
+    },
+    "th06_log_reinit_missing_config": {
+      "original_lines": [
+        "コンフィグデータが見つからないので初期化しました\n"
+      ],
+      "translated_lines": [
+        "Config档案无法找到，所以再次初始化了\n"
+      ]
+    },
+    "th06_log_first_startup_16bit": {
+      "original_lines": [
+        "初回起動、画面を 16Bits で初期化しました\n"
+      ],
+      "translated_lines": [
+        "初次启动，以16Bits初始化了画面\n"
+      ]
+    },
+    "th06_log_first_startup_32bit": {
+      "original_lines": [
+        "初回起動、画面を 32Bits で初期化しました\n"
+      ],
+      "translated_lines": [
+        "初次启动，以32Bits初始化了画面\n"
+      ]
+    },
+    "th06_log_character_init_failure": {
+      "original_lines": [
+        "error : 文字の初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 文字初始化失败了\n"
+      ]
+    },
+    "th06_log_tl_hal_unavailable": {
+      "original_lines": [
+        "T&L HAL は使用できないようです\n"
+      ],
+      "translated_lines": [
+        "T&L HAL 似乎不能使用\n"
+      ]
+    },
+    "th06_log_hal_unavailable": {
+      "original_lines": [
+        "HAL も使用できないようです\n"
+      ],
+      "translated_lines": [
+        "HAL 也不能使用的样子\n"
+      ]
+    },
+    "th06_log_backbuffer_nonlocking_suggestion": {
+      "original_lines": [
+        "バックバッファをロック不可能にしてみます\n"
+      ],
+      "translated_lines": [
+        "尝试让后台缓冲区不可锁定\n"
+      ]
+    },
+    "th06_log_direct3d_init_failure": {
+      "original_lines": [
+        "Direct3D の初期化に失敗、これではゲームは出来ません\n"
+      ],
+      "translated_lines": [
+        "Direct3D 初始化失败，这样无法运行游戏\n"
+      ]
+    },
+    "th06_log_refresh_rate": {
+      "original_lines": [
+        "リフレッシュレートを60Hzに変更します\n"
+      ],
+      "translated_lines": [
+        "将刷新率更改为60Hz\n"
+      ]
+    },
+    "th06_log_vertex": {
+      "original_lines": [
+        "頂点バッファの使用を抑制します\n"
+      ],
+      "translated_lines": [
+        "抑制使用顶点缓冲\n"
+      ]
+    },
+    "th06_log_fog": {
+      "original_lines": [
+        "フォグの使用を抑制します\n"
+      ],
+      "translated_lines": [
+        "抑制使用雾\n"
+      ]
+    },
+    "th06_log_16bit_textures": {
+      "original_lines": [
+        "16Bit のテクスチャの使用を強制します\n"
+      ],
+      "translated_lines": [
+        "强制使用16Bit纹理\n"
+      ]
+    },
+    "th06_log_gouraud_shading": {
+      "original_lines": [
+        "グーローシェーディングを抑制します\n"
+      ],
+      "translated_lines": [
+        "抑制Gouraud阴影处理\n"
+      ]
+    },
+    "th06_log_color_composition": {
+      "original_lines": [
+        "テクスチャの色合成を抑制しますn"
+      ],
+      "translated_lines": [
+        "抑制合成纹理颜色\n"
+      ]
+    },
+    "th06_log_rasterizer_mode": {
+      "original_lines": [
+        "リファレンスラスタライザを強制します\n"
+      ],
+      "translated_lines": [
+        "强制Reference Rasterizer模式\n"
+      ]
+    },
+    "th06_log_clear_buffer": {
+      "original_lines": [
+        "バックバッファの消去を強制します\n"
+      ],
+      "translated_lines": [
+        "强制清除后台缓存\n"
+      ]
+    },
+    "th06_log_minimum_graphics": {
+      "original_lines": [
+        "ゲーム周りのアイテムの描画を抑制します\n"
+      ],
+      "translated_lines": [
+        "不显示必要的最底限的残留物\n"
+      ]
+    },
+    "th06_log_depth_test": {
+      "original_lines": [
+        "デプステストを抑制します\n"
+      ],
+      "translated_lines": [
+        "抑制色深测试\n"
+      ]
+    },
+    "th06_log_force_frame": {
+      "original_lines": [
+        "６０フレーム強制モードにします\n"
+      ],
+      "translated_lines": [
+        "强制60帧模式\n"
+      ]
+    },
+    "th06_log_directinput_usage": {
+      "original_lines": [
+        "パッド、キーボードの入力に DirectInput を使用しません\n"
+      ],
+      "translated_lines": [
+        "不对手柄、键盘输入使用DirectInput\n"
+      ]
+    },
+    "th06_log_window_mode": {
+      "original_lines": [
+        "ウィンドウモードで起動します\n"
+      ],
+      "translated_lines": [
+        "以窗口模式启动\n"
+      ]
+    },
+    "th06_local_stage_data_missing": {
+      "original_lines": [
+        "ステージデータが見つかりません。データが壊れています\n"
+      ],
+      "translated_lines": [
+        "找不到关卡数据。数据已损坏\n"
+      ]
+    },
+    "th06_local_enemy_data_read": {
+      "original_lines": [
+        "敵データの読み込みに失敗しました、データが壊れてるか失われています\n"
+      ],
+      "translated_lines": [
+        "无法读取敌人数据。数据已损坏或丢失\n"
+      ]
+    },
+    "th06_local_ending_file_read": {
+      "original_lines": [
+        "error : エンディングファイルが読み込めない、ファイルが破壊されています\n"
+      ],
+      "translated_lines": [
+        "error : 无法读取结局文件。文件已损坏\n"
+      ]
+    },
+    "th06_local_message_file_read": {
+      "original_lines": [
+        "error : メッセージファイル %s が読み込めませんでした\n"
+      ],
+      "translated_lines": [
+        "error : 无法读取消息文件 %s\n"
+      ]
+    },
+    "th06_local_display_init": {
+      "original_lines": [
+        "error : 2D表示の初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 2D 显示初始化失败\n"
+      ]
+    },
+    "th06_local_effect_init": {
+      "original_lines": [
+        "error : エフェクトの初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 特效初始化失败\n"
+      ]
+    },
+    "th06_local_enemy_ai_init": {
+      "original_lines": [
+        "error : 敵頭脳の初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 敌人行动逻辑初始化失败\n"
+      ]
+    },
+    "th06_local_enemy_init": {
+      "original_lines": [
+        "error : 敵の初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 敌人初始化失败\n"
+      ]
+    },
+    "th06_local_enemy_bullets_init": {
+      "original_lines": [
+        "error : 敵弾の初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 敌弹初始化失败\n"
+      ]
+    },
+    "th06_local_player_init": {
+      "original_lines": [
+        "error : プレイヤーの初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 自机初始化失败\n"
+      ]
+    },
+    "th06_local_background_init": {
+      "original_lines": [
+        "error : 背景データの初期化に失敗しました\n"
+      ],
+      "translated_lines": [
+        "error : 背景数据初始化失败\n"
+      ]
+    },
+    "th06_local_option_restart": {
+      "original_lines": [
+        "再起動を要するオプションが変更されたので再起動します\n"
+      ],
+      "translated_lines": [
+        "已更改需要重启的设置，即将重启\n"
+      ]
+    },
+    "th06_local_direct3d_create": {
+      "original_lines": [
+        "Direct3D オブジェクトは何故か作成出来なかった\n"
+      ],
+      "translated_lines": [
+        "未能创建 Direct3D 对象，原因不明\n"
+      ]
+    },
+    "th06_local_reduced_colors": {
+      "original_lines": [
+        "D3DFMT_A8R8G8B8 をサポートしていません、減色モードで動作します\n"
+      ],
+      "translated_lines": [
+        "不支持 D3DFMT_A8R8G8B8，将以减色模式运行\n"
+      ]
+    },
+    "th06_local_async_flip": {
+      "original_lines": [
+        "ビデオカードが非同期フリップをサポートしていません、Force60Frameで動作できません\n"
+      ],
+      "translated_lines": [
+        "显卡不支持异步翻页，无法使用 Force60Frame\n"
+      ]
+    },
+    "th06_local_emulate_add": {
+      "original_lines": [
+        "D3DTEXOPCAPS_ADD をサポートしていません、色加算エミュレートモードで動作します\n"
+      ],
+      "translated_lines": [
+        "不支持 D3DTEXOPCAPS_ADD，将模拟颜色加法\n"
+      ]
+    },
+    "th06_local_hal": {
+      "original_lines": [
+        "HAL で動作します\n"
+      ],
+      "translated_lines": [
+        "使用 HAL 运行\n"
+      ]
+    },
+    "th06_local_ref": {
+      "original_lines": [
+        "REF で動作しますが、重すぎて恐らくゲームになりません...\n"
+      ],
+      "translated_lines": [
+        "使用 REF 运行，但速度可能慢到无法游玩...\n"
+      ]
+    },
+    "th06_local_refresh_async": {
+      "original_lines": [
+        "リフレッシュレートが変更できません、vsync 非同期に変更します\n"
+      ],
+      "translated_lines": [
+        "无法更改刷新率，将关闭 vsync\n"
+      ]
+    },
+    "th06_local_midi_read": {
+      "original_lines": [
+        "error : MIDI File が読み込めない %s \n"
+      ],
+      "translated_lines": [
+        "error : 无法读取 MIDI File %s \n"
+      ]
+    },
+    "th06_local_directinput_cooperation": {
+      "original_lines": [
+        "DirectInput SetCooperativeLevel が使用できません\n"
+      ],
+      "translated_lines": [
+        "无法使用 DirectInput SetCooperativeLevel\n"
+      ]
+    },
+    "th06_local_directinput_format": {
+      "original_lines": [
+        "DirectInput SetDataFormat が使用できません\n"
+      ],
+      "translated_lines": [
+        "无法使用 DirectInput SetDataFormat\n"
+      ]
+    },
+    "th06_local_directinput_unavailable": {
+      "original_lines": [
+        "DirectInput が使用できません\n"
+      ],
+      "translated_lines": [
+        "无法使用 DirectInput\n"
+      ]
+    },
+    "th06_local_data_version": {
+      "original_lines": [
+        "error : データのバージョンが違います\n"
+      ],
+      "translated_lines": [
+        "error : 数据版本不符\n"
+      ]
+    },
+    "th06_local_directsound_init": {
+      "original_lines": [
+        "DirectSound オブジェクトの初期化が失敗したよ\n"
+      ],
+      "translated_lines": [
+        "DirectSound 对象初始化失败\n"
+      ]
+    },
+    "th06_local_wav_format_uncertain": {
+      "original_lines": [
+        "Wav ファイルじゃない? %s\n"
+      ],
+      "translated_lines": [
+        "可能不是 Wav 文件：%s\n"
+      ]
+    },
+    "th06_local_wav_format": {
+      "original_lines": [
+        "Wav ファイルじゃない %s\n"
+      ],
+      "translated_lines": [
+        "不是 Wav 文件：%s\n"
+      ]
+    },
+    "th06_local_missing_alpha": {
+      "original_lines": [
+        "error : イメージがαを持っていません\n"
+      ],
+      "translated_lines": [
+        "error : 图像缺少 α 通道\n"
+      ]
+    },
+    "th06_local_select_read": {
+      "original_lines": [
+        "セレクト画面の読み込みに失敗\n"
+      ],
+      "translated_lines": [
+        "无法加载选择画面\n"
+      ]
+    }
+  }
+}

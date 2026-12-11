@@ -1,0 +1,519 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th06_102h",
+  "resource": "lilypatch/th06/spells",
+  "entries": {
+    "name-000": {
+      "original_lines": [
+        "月符「ムーンライトレイ」"
+      ],
+      "translated_lines": [
+        "月符「Moonlight Ray」(月亮光)"
+      ]
+    },
+    "name-001": {
+      "original_lines": [
+        "夜符「ナイトバード」"
+      ],
+      "translated_lines": [
+        "夜符「Night Bird」(夜中鸟)"
+      ]
+    },
+    "name-002": {
+      "original_lines": [
+        "闇符「ディマーケイション」"
+      ],
+      "translated_lines": [
+        "暗符「Demarcation」(边界线)"
+      ]
+    },
+    "name-003": {
+      "original_lines": [
+        "氷符「アイシクルフォール」"
+      ],
+      "translated_lines": [
+        "冰符「Icicle Fall」(冰柱散落)"
+      ]
+    },
+    "name-004": {
+      "original_lines": [
+        "雹符「ヘイルストーム」"
+      ],
+      "translated_lines": [
+        "雹符「Hailstorm」(冰雹暴风)"
+      ]
+    },
+    "name-005": {
+      "original_lines": [
+        "凍符「パーフェクトフリーズ」"
+      ],
+      "translated_lines": [
+        "冻符「Perfect Freeze」(完美冻结)"
+      ]
+    },
+    "name-006": {
+      "original_lines": [
+        "雪符「ダイアモンドブリザード」"
+      ],
+      "translated_lines": [
+        "雪符「Diamond Blizzard」(钻石风暴)"
+      ]
+    },
+    "name-007": {
+      "original_lines": [
+        "華符「芳華絢爛」"
+      ],
+      "translated_lines": [
+        "华符「芳华绚烂」"
+      ]
+    },
+    "name-008": {
+      "original_lines": [
+        "華符「セラギネラ９」"
+      ],
+      "translated_lines": [
+        "华符「Selaginella 9」(卷柏 9)"
+      ]
+    },
+    "name-009": {
+      "original_lines": [
+        "虹符「彩虹の風鈴」"
+      ],
+      "translated_lines": [
+        "虹符「彩虹的风铃」"
+      ]
+    },
+    "name-010": {
+      "original_lines": [
+        "幻符「華想夢葛」"
+      ],
+      "translated_lines": [
+        "幻符「华想梦葛」"
+      ]
+    },
+    "name-011": {
+      "original_lines": [
+        "彩符「彩雨」"
+      ],
+      "translated_lines": [
+        "彩符「彩雨」"
+      ]
+    },
+    "name-012": {
+      "original_lines": [
+        "彩符「彩光乱舞」"
+      ],
+      "translated_lines": [
+        "彩符「彩光乱舞」"
+      ]
+    },
+    "name-013": {
+      "original_lines": [
+        "彩符「極彩颱風」"
+      ],
+      "translated_lines": [
+        "彩符「极彩台风」"
+      ]
+    },
+    "name-014": {
+      "original_lines": [
+        "火符「アグニシャイン」"
+      ],
+      "translated_lines": [
+        "火符「Agni Shine」(火神之光)"
+      ]
+    },
+    "name-015": {
+      "original_lines": [
+        "水符「プリンセスウンディネ」"
+      ],
+      "translated_lines": [
+        "水符「Princess Undine」(水精公主)"
+      ]
+    },
+    "name-016": {
+      "original_lines": [
+        "木符「シルフィホルン」"
+      ],
+      "translated_lines": [
+        "木符「Sylphy Horn」(风灵的角笛)"
+      ]
+    },
+    "name-017": {
+      "original_lines": [
+        "土符「レイジィトリリトン」"
+      ],
+      "translated_lines": [
+        "土符「Lazy Trilithon」(慵懒三石塔)"
+      ]
+    },
+    "name-018": {
+      "original_lines": [
+        "金符「メタルファティーグ」"
+      ],
+      "translated_lines": [
+        "金符「Metal Fatigue」(金属疲劳)"
+      ]
+    },
+    "name-019": {
+      "original_lines": [
+        "火符「アグニシャイン上級」"
+      ],
+      "translated_lines": [
+        "火符「Agni Shine上级」(火神之光)"
+      ]
+    },
+    "name-020": {
+      "original_lines": [
+        "木符「シルフィホルン上級」"
+      ],
+      "translated_lines": [
+        "木符「Sylphy Horn上级」(风灵的角笛)"
+      ]
+    },
+    "name-021": {
+      "original_lines": [
+        "土符「レイジィトリリトン上級」"
+      ],
+      "translated_lines": [
+        "土符「Lazy Trilithon上级」(慵懒三石塔)"
+      ]
+    },
+    "name-022": {
+      "original_lines": [
+        "火符「アグニレイディアンス」"
+      ],
+      "translated_lines": [
+        "火符「Agni Radiance」(火神的光辉)"
+      ]
+    },
+    "name-023": {
+      "original_lines": [
+        "水符「ベリーインレイク」"
+      ],
+      "translated_lines": [
+        "水符「Bury in Lake」(湖葬)"
+      ]
+    },
+    "name-024": {
+      "original_lines": [
+        "木符「グリーンストーム」"
+      ],
+      "translated_lines": [
+        "木符「Green Storm」(绿色风暴)"
+      ]
+    },
+    "name-025": {
+      "original_lines": [
+        "土符「トリリトンシェイク」"
+      ],
+      "translated_lines": [
+        "土符「Trilithon Shake」(三石塔的震动)"
+      ]
+    },
+    "name-026": {
+      "original_lines": [
+        "金符「シルバードラゴン」"
+      ],
+      "translated_lines": [
+        "金符「Silver Dragon」(银龙)"
+      ]
+    },
+    "name-027": {
+      "original_lines": [
+        "火＆土符「ラーヴァクロムレク」"
+      ],
+      "translated_lines": [
+        "火&土符「Lava Cromlech」(熔岩环石阵)"
+      ]
+    },
+    "name-028": {
+      "original_lines": [
+        "木＆火符「フォレストブレイズ」"
+      ],
+      "translated_lines": [
+        "木&火符「Forest Blaze」(森林大火)"
+      ]
+    },
+    "name-029": {
+      "original_lines": [
+        "水＆木符「ウォーターエルフ」"
+      ],
+      "translated_lines": [
+        "水&木符「Water Elf」(水精灵)"
+      ]
+    },
+    "name-030": {
+      "original_lines": [
+        "金＆水符「マーキュリポイズン」"
+      ],
+      "translated_lines": [
+        "金&水符「Mercury Poison」(水银之毒)"
+      ]
+    },
+    "name-031": {
+      "original_lines": [
+        "土＆金符「エメラルドメガリス」"
+      ],
+      "translated_lines": [
+        "土&金符「Emerald Megalith」(祖母绿巨石)"
+      ]
+    },
+    "name-032": {
+      "original_lines": [
+        "奇術「ミスディレクション」"
+      ],
+      "translated_lines": [
+        "奇术「Misdirection」(误导)"
+      ]
+    },
+    "name-033": {
+      "original_lines": [
+        "奇術「幻惑ミスディレクション」"
+      ],
+      "translated_lines": [
+        "奇术「幻惑Misdirection」(幻惑误导)"
+      ]
+    },
+    "name-034": {
+      "original_lines": [
+        "幻在「クロックコープス」"
+      ],
+      "translated_lines": [
+        "幻在「Clock Corpse」(钟表的残骸)"
+      ]
+    },
+    "name-035": {
+      "original_lines": [
+        "幻象「ルナクロック」"
+      ],
+      "translated_lines": [
+        "幻象「Luna Clock」(月神之钟)"
+      ]
+    },
+    "name-036": {
+      "original_lines": [
+        "メイド秘技「操りドール」"
+      ],
+      "translated_lines": [
+        "女仆秘技「操弄玩偶」"
+      ]
+    },
+    "name-037": {
+      "original_lines": [
+        "幻幽「ジャック・ザ・ルドビレ」"
+      ],
+      "translated_lines": [
+        "幻幽「Jack the Ludo Bile」(迷幻的杰克)"
+      ]
+    },
+    "name-038": {
+      "original_lines": [
+        "幻世「ザ・ワールド」"
+      ],
+      "translated_lines": [
+        "幻世「The World」(世界)"
+      ]
+    },
+    "name-039": {
+      "original_lines": [
+        "メイド秘技「殺人ドール」"
+      ],
+      "translated_lines": [
+        "女仆秘技「杀人玩偶」"
+      ]
+    },
+    "name-040": {
+      "original_lines": [
+        "奇術「エターナルミーク」"
+      ],
+      "translated_lines": [
+        "奇术「Eternal Meek」(永恒的温柔)"
+      ]
+    },
+    "name-041": {
+      "original_lines": [
+        "天罰「スターオブダビデ」"
+      ],
+      "translated_lines": [
+        "天罚「Star of David」(大卫之星)"
+      ]
+    },
+    "name-042": {
+      "original_lines": [
+        "冥符「紅色の冥界」"
+      ],
+      "translated_lines": [
+        "冥符「红色的冥界」"
+      ]
+    },
+    "name-043": {
+      "original_lines": [
+        "呪詛「ブラド・ツェペシュの呪い」"
+      ],
+      "translated_lines": [
+        "咒诅「弗拉德·采佩什的诅咒」"
+      ]
+    },
+    "name-044": {
+      "original_lines": [
+        "紅符「スカーレットシュート」"
+      ],
+      "translated_lines": [
+        "红符「Scarlet Shoot」(绯红之击)"
+      ]
+    },
+    "name-045": {
+      "original_lines": [
+        "「レッドマジック」"
+      ],
+      "translated_lines": [
+        "「Red Magic」(红魔法)"
+      ]
+    },
+    "name-046": {
+      "original_lines": [
+        "神罰「幼きデーモンロード」"
+      ],
+      "translated_lines": [
+        "神罚「年幼的恶魔之王」"
+      ]
+    },
+    "name-047": {
+      "original_lines": [
+        "獄符「千本の針の山」"
+      ],
+      "translated_lines": [
+        "狱符「千根针的针山」"
+      ]
+    },
+    "name-048": {
+      "original_lines": [
+        "神術「吸血鬼幻想」"
+      ],
+      "translated_lines": [
+        "神术「吸血鬼幻想」"
+      ]
+    },
+    "name-049": {
+      "original_lines": [
+        "紅符「スカーレットマイスタ」"
+      ],
+      "translated_lines": [
+        "红符「Scarlet Meister」(绯红之主)"
+      ]
+    },
+    "name-050": {
+      "original_lines": [
+        "「紅色の幻想郷」"
+      ],
+      "translated_lines": [
+        "「红色的幻想乡」"
+      ]
+    },
+    "name-051": {
+      "original_lines": [
+        "月符「サイレントセレナ」"
+      ],
+      "translated_lines": [
+        "月符「Silent Selene」(沉静的月神)"
+      ]
+    },
+    "name-052": {
+      "original_lines": [
+        "日符「ロイヤルフレア」"
+      ],
+      "translated_lines": [
+        "日符「Royal Flare」(皇家烈焰)"
+      ]
+    },
+    "name-053": {
+      "original_lines": [
+        "火水木金土符「賢者の石」"
+      ],
+      "translated_lines": [
+        "火水木金土符「贤者之石」"
+      ]
+    },
+    "name-054": {
+      "original_lines": [
+        "禁忌「クランベリートラップ」"
+      ],
+      "translated_lines": [
+        "禁忌「Cranberry Trap」(蔓越莓陷阱)"
+      ]
+    },
+    "name-055": {
+      "original_lines": [
+        "禁忌「レーヴァテイン」"
+      ],
+      "translated_lines": [
+        "禁忌「Laevatein」(莱瓦汀)"
+      ]
+    },
+    "name-056": {
+      "original_lines": [
+        "禁忌「フォーオブアカインド」"
+      ],
+      "translated_lines": [
+        "禁忌「Four of a Kind」(四重存在)"
+      ]
+    },
+    "name-057": {
+      "original_lines": [
+        "禁忌「カゴメカゴメ」"
+      ],
+      "translated_lines": [
+        "禁忌「Kagome Kagome」(笼中鸟)"
+      ]
+    },
+    "name-058": {
+      "original_lines": [
+        "禁忌「恋の迷路」"
+      ],
+      "translated_lines": [
+        "禁忌「恋之迷宫」"
+      ]
+    },
+    "name-059": {
+      "original_lines": [
+        "禁弾「スターボウブレイク」"
+      ],
+      "translated_lines": [
+        "禁弹「Starbow Break」(星虹破碎)"
+      ]
+    },
+    "name-060": {
+      "original_lines": [
+        "禁弾「カタディオプトリック」"
+      ],
+      "translated_lines": [
+        "禁弹「Catadioptric」(折反射)"
+      ]
+    },
+    "name-061": {
+      "original_lines": [
+        "禁弾「過去を刻む時計」"
+      ],
+      "translated_lines": [
+        "禁弹「刻着过去的钟表」"
+      ]
+    },
+    "name-062": {
+      "original_lines": [
+        "秘弾「そして誰もいなくなるか？」"
+      ],
+      "translated_lines": [
+        "秘弹「之后就一个人都没有了吗？」"
+      ]
+    },
+    "name-063": {
+      "original_lines": [
+        "ＱＥＤ「４９５年の波紋」"
+      ],
+      "translated_lines": [
+        "QED「495年的波纹」"
+      ]
+    }
+  }
+}

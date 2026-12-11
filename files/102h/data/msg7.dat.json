@@ -1,0 +1,1073 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th06_102h",
+  "resource": "data/msg7.dat",
+  "entries": {
+    "0/60_0": {
+      "original_lines": [
+        "今日はいつにもまして暑いわね"
+      ],
+      "translated_lines": [
+        "今天真是热得不同寻常"
+      ]
+    },
+    "0/61_0": {
+      "original_lines": [
+        "こんなに攻撃が激しいのは"
+      ],
+      "translated_lines": [
+        "敌人的火力这么猛烈"
+      ]
+    },
+    "0/62_0": {
+      "original_lines": [
+        "さっきの女の子がおかしくなっ",
+        "ちゃったから？"
+      ],
+      "translated_lines": [
+        "是因为刚才那姑娘发疯了吗？"
+      ]
+    },
+    "0/64_0": {
+      "original_lines": [
+        "　甘いわ！",
+        "　そこの紅白！"
+      ],
+      "translated_lines": [
+        "你太天真了！",
+        "那边的红白！"
+      ]
+    },
+    "0/66_0": {
+      "original_lines": [
+        "他にもおかしい奴が居るのね？"
+      ],
+      "translated_lines": [
+        "疯子还不止一个？"
+      ]
+    },
+    "0/247_0": {
+      "original_lines": [
+        "おまたせ"
+      ],
+      "translated_lines": [
+        "久等了"
+      ]
+    },
+    "0/247_h1_0": {
+      "original_lines": [
+        "　　　　悪魔の妹　　　　　",
+        "フランドール・スカーレット"
+      ],
+      "translated_lines": [
+        "恶魔的妹妹",
+        "芙兰朵露·斯卡蕾特"
+      ]
+    },
+    "0/248_0": {
+      "original_lines": [
+        "誰？前来た時は居なかったような",
+        "気がするけど・・・"
+      ],
+      "translated_lines": [
+        "你是谁？我以前来的时候",
+        "好像没见过你……"
+      ]
+    },
+    "0/250_0": {
+      "original_lines": [
+        "居たけど、見えなかったの"
+      ],
+      "translated_lines": [
+        "我一直都在，只是你没看见罢了"
+      ]
+    },
+    "0/251_0": {
+      "original_lines": [
+        "で、あなたはもしかして人間？"
+      ],
+      "translated_lines": [
+        "难道你就是人类？"
+      ]
+    },
+    "0/252_0": {
+      "original_lines": [
+        "ああ、そうよ"
+      ],
+      "translated_lines": [
+        "对呀"
+      ]
+    },
+    "0/253_0": {
+      "original_lines": [
+        "だましたりしてない？"
+      ],
+      "translated_lines": [
+        "你没骗我吧？"
+      ]
+    },
+    "0/254_0": {
+      "original_lines": [
+        "人間って飲み物の形でしか見たこと",
+        "無いの"
+      ],
+      "translated_lines": [
+        "我只见过变成饮料的人类"
+      ]
+    },
+    "0/256_0": {
+      "original_lines": [
+        "ああ、人間だよ"
+      ],
+      "translated_lines": [
+        "没骗你，我就是人类"
+      ]
+    },
+    "0/257_0": {
+      "original_lines": [
+        "人間は、紅茶よりは複雑なもの",
+        "なのよ。殆どの人はね"
+      ],
+      "translated_lines": [
+        "人类，可比红茶复杂多了。",
+        "至少绝大多数人是这样的"
+      ]
+    },
+    "0/259_0": {
+      "original_lines": [
+        "ほら、鶏って"
+      ],
+      "translated_lines": [
+        "你想，鸡这种动物呀"
+      ]
+    },
+    "0/260_0": {
+      "original_lines": [
+        "あー？"
+      ],
+      "translated_lines": [
+        "啥？"
+      ]
+    },
+    "0/261_0": {
+      "original_lines": [
+        "捌いたり出来ない人でも",
+        "美味しく頂けるの"
+      ],
+      "translated_lines": [
+        "哪怕是不会杀鸡的人",
+        "照样能品尝美味的鸡肉"
+      ]
+    },
+    "0/263_0": {
+      "original_lines": [
+        "あんたんところは、人間を誰が",
+        "捌くの？"
+      ],
+      "translated_lines": [
+        "你家是由谁负责宰杀人类呢？"
+      ]
+    },
+    "0/265_0": {
+      "original_lines": [
+        "さー？　お姉様がやってる",
+        "わけ無いし・・・"
+      ],
+      "translated_lines": [
+        "谁知道呢——？",
+        "反正不可能是姐姐……"
+      ]
+    },
+    "0/267_0": {
+      "original_lines": [
+        "お姉様？"
+      ],
+      "translated_lines": [
+        "姐姐？"
+      ]
+    },
+    "0/268_0": {
+      "original_lines": [
+        "レプリカとかいう、悪魔のこと？"
+      ],
+      "translated_lines": [
+        "你是说那个叫雷普莉卡的恶魔？"
+      ]
+    },
+    "0/269_0": {
+      "original_lines": [
+        "レミリア！",
+        "レミリアお姉様よ"
+      ],
+      "translated_lines": [
+        "是蕾米莉亚！",
+        "蕾米莉亚姐姐"
+      ]
+    },
+    "0/271_0": {
+      "original_lines": [
+        "あいつは絶対に、調理は出来ない",
+        "と思うよ"
+      ],
+      "translated_lines": [
+        "那家伙肯定对烹饪一窍不通"
+      ]
+    },
+    "0/273_0": {
+      "original_lines": [
+        "しないわ"
+      ],
+      "translated_lines": [
+        "姐姐从没下过厨"
+      ]
+    },
+    "0/274_0": {
+      "original_lines": [
+        "妹君に言いたいけど"
+      ],
+      "translated_lines": [
+        "小妹妹，听我说"
+      ]
+    },
+    "0/275_0": {
+      "original_lines": [
+        "お姉様はいつも家の神社に入り",
+        "浸って迷惑なの"
+      ],
+      "translated_lines": [
+        "你那姐姐成天在我家神社晃悠",
+        "烦的不得了"
+      ]
+    },
+    "0/277_0": {
+      "original_lines": [
+        "何とか言ってやってよ"
+      ],
+      "translated_lines": [
+        "你能不能说说她"
+      ]
+    },
+    "0/278_0": {
+      "original_lines": [
+        "知ってるわよ。"
+      ],
+      "translated_lines": [
+        "这事我知道。"
+      ]
+    },
+    "0/279_0": {
+      "original_lines": [
+        "私も行こうとしたら・・・"
+      ],
+      "translated_lines": [
+        "我也打算过去……"
+      ]
+    },
+    "0/280_0": {
+      "original_lines": [
+        "するな"
+      ],
+      "translated_lines": [
+        "别了"
+      ]
+    },
+    "0/281_0": {
+      "original_lines": [
+        "止められた",
+        "お外は豪雨で歩けない"
+      ],
+      "translated_lines": [
+        "可是却被拦住了",
+        "外面下着大雨，我连一步都走不动"
+      ]
+    },
+    "0/283_0": {
+      "original_lines": [
+        "要注意人物なんだね",
+        "過去になんかやらかしたの？"
+      ],
+      "translated_lines": [
+        "合着你是个危险人物呀",
+        "你以前干了什么坏事吗？"
+      ]
+    },
+    "0/285_0": {
+      "original_lines": [
+        "何も出来るはずがないわ"
+      ],
+      "translated_lines": [
+        "我怎么可能干坏事呢"
+      ]
+    },
+    "0/286_0": {
+      "original_lines": [
+        "私は４９５年間一回も、お外に出て",
+        "ないのよ"
+      ],
+      "translated_lines": [
+        "这495年来",
+        "我一次都没出过门呢"
+      ]
+    },
+    "0/288_0": {
+      "original_lines": [
+        "ほんとに、問題児なのね"
+      ],
+      "translated_lines": [
+        "完全就是问题儿童啊"
+      ]
+    },
+    "0/289_0": {
+      "original_lines": [
+        "そこに飛び込む遊び道具・・・"
+      ],
+      "translated_lines": [
+        "可今天玩具自己飞进来了……"
+      ]
+    },
+    "0/290_0": {
+      "original_lines": [
+        "何して遊ぶ？"
+      ],
+      "translated_lines": [
+        "你要玩什么？"
+      ]
+    },
+    "0/291_0": {
+      "original_lines": [
+        "弾幕ごっこ"
+      ],
+      "translated_lines": [
+        "弹幕游戏"
+      ]
+    },
+    "0/292_0": {
+      "original_lines": [
+        "ああ、パターン作りごっこね",
+        "それは私の得意分野だわ"
+      ],
+      "translated_lines": [
+        "哦，画图案的游戏呗",
+        "这可是我的拿手好戏"
+      ]
+    },
+    "1/61_0": {
+      "original_lines": [
+        "見た？",
+        "これが神に仕えるものの力なのよ！"
+      ],
+      "translated_lines": [
+        "瞧见没？",
+        "这就是侍奉神明之人的力量！"
+      ]
+    },
+    "1/63_0": {
+      "original_lines": [
+        "そんなんで勝ったと思っちゃうんだ"
+      ],
+      "translated_lines": [
+        "别以为这就算赢了"
+      ]
+    },
+    "1/64_0": {
+      "original_lines": [
+        "まだまだこれからよ！"
+      ],
+      "translated_lines": [
+        "好戏才刚刚开始呢！"
+      ]
+    },
+    "1/65_0": {
+      "original_lines": [
+        "！？"
+      ],
+      "translated_lines": [
+        "！？"
+      ]
+    },
+    "1/66_0": {
+      "original_lines": [
+        "って、もうそんな余裕も無いくせに"
+      ],
+      "translated_lines": [
+        "少唬人，你哪还有什么余力"
+      ]
+    },
+    "1/67_0": {
+      "original_lines": [
+        "はい、もう、煙も出ません"
+      ],
+      "translated_lines": [
+        "是啊，我连一丝烟都冒不出来了"
+      ]
+    },
+    "1/68_0": {
+      "original_lines": [
+        "いつでも遊びに来てあげるから"
+      ],
+      "translated_lines": [
+        "我以后会经常过来找你玩的"
+      ]
+    },
+    "1/69_0": {
+      "original_lines": [
+        "頼むから、神社に遊びに来ないで"
+      ],
+      "translated_lines": [
+        "所以算我求你了，别跑到神社来"
+      ]
+    },
+    "1/70_0": {
+      "original_lines": [
+        "あら、お礼にケーキと紅茶を",
+        "持って行こうと思ってたのに。"
+      ],
+      "translated_lines": [
+        "是吗，我本来还准备",
+        "带些蛋糕和红茶送给你呢。"
+      ]
+    },
+    "1/72_0": {
+      "original_lines": [
+        "あんたの所の食べ物は人間の所に",
+        "もってきちゃだめだって"
+      ],
+      "translated_lines": [
+        "你家的食物可不能摆到人类面前"
+      ]
+    },
+    "1/74_0": {
+      "original_lines": [
+        "甘さ控えめよ？"
+      ],
+      "translated_lines": [
+        "都是低糖的哦？"
+      ]
+    },
+    "1/75_0": {
+      "original_lines": [
+        "ノンシュガーでも！"
+      ],
+      "translated_lines": [
+        "无糖也不行！"
+      ]
+    },
+    "1/76_0": {
+      "original_lines": [
+        "良い子はおとなしく帰って",
+        "寝てなさい"
+      ],
+      "translated_lines": [
+        "好孩子现在应该乖乖回家睡觉了"
+      ]
+    },
+    "1/78_0": {
+      "original_lines": [
+        "・・・ここは私の家よ？"
+      ],
+      "translated_lines": [
+        "……这里就是我家呀？"
+      ]
+    },
+    "1/79_0": {
+      "original_lines": [
+        "じゃぁ帰らなくてもいいわ",
+        "悪い子は"
+      ],
+      "translated_lines": [
+        "你是坏孩子",
+        "那就不用回了"
+      ]
+    },
+    "1/81_0": {
+      "original_lines": [
+        "私はそろそろ帰るけど"
+      ],
+      "translated_lines": [
+        "反正我得回去了"
+      ]
+    },
+    "1/82_0": {
+      "original_lines": [
+        "悪い子は、帰らなくてもいいのよ"
+      ],
+      "translated_lines": [
+        "坏孩子不用回去哦"
+      ]
+    },
+    "1/83_0": {
+      "original_lines": [
+        "・・・神社にもう一人悪い子",
+        "置いてきたから"
+      ],
+      "translated_lines": [
+        "……还有个坏孩子留在神社里呢"
+      ]
+    },
+    "1/85_0": {
+      "original_lines": [
+        "悪い子って、誰のこと？"
+      ],
+      "translated_lines": [
+        "坏孩子是说谁呀？"
+      ]
+    },
+    "1/86_0": {
+      "original_lines": [
+        "あんたと姉さんだ！！"
+      ],
+      "translated_lines": [
+        "就是你和你姐啦！！"
+      ]
+    },
+    "2/60_0": {
+      "original_lines": [
+        "なによ",
+        "また来たの？"
+      ],
+      "translated_lines": [
+        "什么呀",
+        "你又来了？"
+      ]
+    },
+    "2/150_0": {
+      "original_lines": [
+        "また来たの"
+      ],
+      "translated_lines": [
+        "我又来了"
+      ]
+    },
+    "2/221_0": {
+      "original_lines": [
+        "今日は、喘息も調子良いから、"
+      ],
+      "translated_lines": [
+        "今天我的哮喘好多了"
+      ]
+    },
+    "2/282_0": {
+      "original_lines": [
+        "とっておきの魔法",
+        "見せてあげるわ！"
+      ],
+      "translated_lines": [
+        "就让你见识见识",
+        "我的魔法杀手锏！"
+      ]
+    },
+    "10/60_0": {
+      "original_lines": [
+        "どうしちゃったんだ？",
+        "この館"
+      ],
+      "translated_lines": [
+        "怎么回事啊？",
+        "这宅子"
+      ]
+    },
+    "10/61_0": {
+      "original_lines": [
+        "今はレミリアは神社に居るはずだぜ"
+      ],
+      "translated_lines": [
+        "蕾米莉亚不是在神社嘛"
+      ]
+    },
+    "10/62_0": {
+      "original_lines": [
+        "なんで、こんなに館の攻撃が",
+        "激しいんだ？"
+      ],
+      "translated_lines": [
+        "这里的火力",
+        "为什么还是这么猛？"
+      ]
+    },
+    "10/64_0": {
+      "original_lines": [
+        "　なんかお呼びかしら？"
+      ],
+      "translated_lines": [
+        "有人叫我吗？"
+      ]
+    },
+    "10/65_0": {
+      "original_lines": [
+        "呼んでないぜ"
+      ],
+      "translated_lines": [
+        "没叫你"
+      ]
+    },
+    "10/246_0": {
+      "original_lines": [
+        "おまたせ"
+      ],
+      "translated_lines": [
+        "久等了"
+      ]
+    },
+    "10/247_0": {
+      "original_lines": [
+        "あんた誰？"
+      ],
+      "translated_lines": [
+        "你谁啊？"
+      ]
+    },
+    "10/248_0": {
+      "original_lines": [
+        "人に名前を聞くときは・・・"
+      ],
+      "translated_lines": [
+        "打听别人姓名之前……"
+      ]
+    },
+    "10/249_0": {
+      "original_lines": [
+        "ああ、私？"
+      ],
+      "translated_lines": [
+        "啊，我先说吗？"
+      ]
+    },
+    "10/250_0": {
+      "original_lines": [
+        "そうだな、博麗霊夢、巫女だぜ"
+      ],
+      "translated_lines": [
+        "这个嘛，我叫博丽灵梦，是个巫女"
+      ]
+    },
+    "10/251_0": {
+      "original_lines": [
+        "フランドールよ",
+        "魔理沙さん（巫女は無理があるわ）"
+      ],
+      "translated_lines": [
+        "我是芙兰朵露",
+        "魔理沙小姐（你可不像巫女哦）"
+      ]
+    },
+    "10/252_h1_0": {
+      "original_lines": [
+        "　　　　悪魔の妹　　　　　",
+        "フランドール・スカーレット"
+      ],
+      "translated_lines": [
+        "恶魔的妹妹",
+        "芙兰朵露·斯卡蕾特"
+      ]
+    },
+    "10/253_0": {
+      "original_lines": [
+        "あんた、なにもん？",
+        "（看護婦の方が良かったか？）"
+      ],
+      "translated_lines": [
+        "你是什么人？",
+        "（刚刚是不是应该说护士呢？）"
+      ]
+    },
+    "10/255_0": {
+      "original_lines": [
+        "私はずっと家に居たわ"
+      ],
+      "translated_lines": [
+        "我一直待在这个家里"
+      ]
+    },
+    "10/256_0": {
+      "original_lines": [
+        "あなたがこの家に入り浸ってる",
+        "ときもね"
+      ],
+      "translated_lines": [
+        "你天天赖在这儿不走的时候",
+        "我都在"
+      ]
+    },
+    "10/258_0": {
+      "original_lines": [
+        "居たっけ？"
+      ],
+      "translated_lines": [
+        "有你这号人吗？"
+      ]
+    },
+    "10/259_0": {
+      "original_lines": [
+        "ずっと地下で休んでいたわ"
+      ],
+      "translated_lines": [
+        "我一直在地底下休息"
+      ]
+    },
+    "10/260_0": {
+      "original_lines": [
+        "４９５年くらいね"
+      ],
+      "translated_lines": [
+        "休息了大概495年吧"
+      ]
+    },
+    "10/261_0": {
+      "original_lines": [
+        "いいねぇ、私は週休２日だぜ"
+      ],
+      "translated_lines": [
+        "真好，我一周才休息两天呢"
+      ]
+    },
+    "10/262_0": {
+      "original_lines": [
+        "いつもお姉様とやり取りして",
+        "いるの、聞いていたわ"
+      ],
+      "translated_lines": [
+        "你平时跟姐姐聊天的时候",
+        "我都听着呢"
+      ]
+    },
+    "10/264_0": {
+      "original_lines": [
+        "お姉様？",
+        "妹君かえ"
+      ],
+      "translated_lines": [
+        "姐姐？",
+        "你是蕾米莉亚的妹妹吗"
+      ]
+    },
+    "10/266_0": {
+      "original_lines": [
+        "私も人間と言うものが見たく",
+        "なって、外に出ようとしたの"
+      ],
+      "translated_lines": [
+        "我也想出去看看所谓的人类"
+      ]
+    },
+    "10/268_0": {
+      "original_lines": [
+        "良かったじゃないか",
+        "ほれほれ、思う存分見るが良い"
+      ],
+      "translated_lines": [
+        "这不正好",
+        "看吧看吧，随便你看"
+      ]
+    },
+    "10/270_0": {
+      "original_lines": [
+        "一緒に遊んでくれるのかしら？"
+      ],
+      "translated_lines": [
+        "你能陪我玩嘛？"
+      ]
+    },
+    "10/271_0": {
+      "original_lines": [
+        "いくら出す？"
+      ],
+      "translated_lines": [
+        "你出多少钱？"
+      ]
+    },
+    "10/272_0": {
+      "original_lines": [
+        "コインいっこ"
+      ],
+      "translated_lines": [
+        "一个硬币"
+      ]
+    },
+    "10/273_0": {
+      "original_lines": [
+        "一個じゃ、",
+        "人命も買えないぜ"
+      ],
+      "translated_lines": [
+        "才一个硬币",
+        "连人命都买不起呀"
+      ]
+    },
+    "10/275_0": {
+      "original_lines": [
+        "あなたが、コンティニュー",
+        "出来ないのさ！"
+      ],
+      "translated_lines": [
+        "你这样",
+        "是没法续关的哦！"
+      ]
+    },
+    "11/61_0": {
+      "original_lines": [
+        "さー、満足した？"
+      ],
+      "translated_lines": [
+        "咋样啊，开心了吗？"
+      ]
+    },
+    "11/62_0": {
+      "original_lines": [
+        "嘘みたい",
+        "私が負けるなんて・・・"
+      ],
+      "translated_lines": [
+        "这是在做梦吗",
+        "我怎么可能会输……"
+      ]
+    },
+    "11/64_0": {
+      "original_lines": [
+        "ああ、割と嘘かもな"
+      ],
+      "translated_lines": [
+        "嗯，没准真是梦呢"
+      ]
+    },
+    "11/65_0": {
+      "original_lines": [
+        "今日は、私はもう帰るけど"
+      ],
+      "translated_lines": [
+        "今天我就先回去啦"
+      ]
+    },
+    "11/66_0": {
+      "original_lines": [
+        "ああ、満足したわ"
+      ],
+      "translated_lines": [
+        "啊，玩得真尽兴"
+      ]
+    },
+    "11/67_0": {
+      "original_lines": [
+        "でも、結局また一人になるのか"
+      ],
+      "translated_lines": [
+        "可到头来，又只剩下我一个人了吗"
+      ]
+    },
+    "11/68_0": {
+      "original_lines": [
+        "♪！"
+      ],
+      "translated_lines": [
+        "♪！"
+      ]
+    },
+    "11/69_0": {
+      "original_lines": [
+        "一人になったら首を吊るんだろ？"
+      ],
+      "translated_lines": [
+        "你落单了就会上吊吗？"
+      ]
+    },
+    "11/70_0": {
+      "original_lines": [
+        "何でよ？"
+      ],
+      "translated_lines": [
+        "为什么？"
+      ]
+    },
+    "11/71_0": {
+      "original_lines": [
+        "She went and hanged herself ",
+        "     and then there were none."
+      ],
+      "translated_lines": [
+        "She went and hanged herself",
+        "and then there were none."
+      ]
+    },
+    "11/73_0": {
+      "original_lines": [
+        "（一人が首を吊って",
+        "　そして誰もいなくなった）"
+      ],
+      "translated_lines": [
+        "（一个小姑娘，落单孤零零",
+        "　悬梁了此生，一个也不剩）"
+      ]
+    },
+    "11/75_0": {
+      "original_lines": [
+        "誰からそれを聞いたのよー"
+      ],
+      "translated_lines": [
+        "你这是从哪里听来的呀——"
+      ]
+    },
+    "11/76_0": {
+      "original_lines": [
+        "有名な童謡だぜ"
+      ],
+      "translated_lines": [
+        "这是一首著名的童谣哦"
+      ]
+    },
+    "11/77_0": {
+      "original_lines": [
+        "私の予定では最後の一人は",
+        "あなただったのよ？"
+      ],
+      "translated_lines": [
+        "我本来还打算让你来当",
+        "这最后一个人呢"
+      ]
+    },
+    "11/79_0": {
+      "original_lines": [
+        "さっきの攻撃で、おまえが",
+        "消えたときだな"
+      ],
+      "translated_lines": [
+        "你是说刚才你在消失不见时",
+        "施展的攻击吗"
+      ]
+    },
+    "11/81_0": {
+      "original_lines": [
+        "She died by the bullet  ",
+        "   and then there were none."
+      ],
+      "translated_lines": [
+        "She died by the bullet",
+        "and then there were none."
+      ]
+    },
+    "11/83_0": {
+      "original_lines": [
+        "（一人が弾幕を避けきれず",
+        "　そして誰もいなくなった）"
+      ],
+      "translated_lines": [
+        "（一个小姑娘，落单孤零零",
+        "　弹幕躲不开，一个也不剩）"
+      ]
+    },
+    "11/85_0": {
+      "original_lines": [
+        "当てが外れて悪かったな。",
+        "あいにく、弾避けは得意なんでねぇ"
+      ],
+      "translated_lines": [
+        "不好意思呀，搅了你的如意算盘。",
+        "谁叫我这么擅长躲弹幕呢"
+      ]
+    },
+    "11/87_0": {
+      "original_lines": [
+        "ま、いいけどね",
+        "首吊ったって死ねないから"
+      ],
+      "translated_lines": [
+        "唉，也行吧",
+        "反正我上吊也死不了"
+      ]
+    },
+    "11/89_0": {
+      "original_lines": [
+        "首吊り死体は醜いぜ"
+      ],
+      "translated_lines": [
+        "吊死的尸体很难看的"
+      ]
+    },
+    "11/90_0": {
+      "original_lines": [
+        "大人しく本当の歌どおりにしとけよ"
+      ],
+      "translated_lines": [
+        "你还是乖乖照着原本的歌词做吧"
+      ]
+    },
+    "11/91_0": {
+      "original_lines": [
+        "本当の歌って？"
+      ],
+      "translated_lines": [
+        "原本的歌词？"
+      ]
+    },
+    "11/92_0": {
+      "original_lines": [
+        "おいおい、知らんのか？"
+      ],
+      "translated_lines": [
+        "不是吧，你真不知道？"
+      ]
+    },
+    "11/93_0": {
+      "original_lines": [
+        "She got married ",
+        "   and then there were none..."
+      ],
+      "translated_lines": [
+        "She got married",
+        "and then there were none..."
+      ]
+    },
+    "11/95_0": {
+      "original_lines": [
+        "誰とよ"
+      ],
+      "translated_lines": [
+        "跟谁呀"
+      ]
+    },
+    "11/96_0": {
+      "original_lines": [
+        "神社の娘でも紹介するぜ"
+      ],
+      "translated_lines": [
+        "我给你介绍个神社的姑娘吧"
+      ]
+    },
+    "12/60_0": {
+      "original_lines": [
+        "なによ",
+        "また来たの？"
+      ],
+      "translated_lines": [
+        "什么呀",
+        "你又来了？"
+      ]
+    },
+    "12/150_0": {
+      "original_lines": [
+        "あんたかい？",
+        "これらの仕業は？"
+      ],
+      "translated_lines": [
+        "是你吗？",
+        "是你干的好事吗？"
+      ]
+    },
+    "12/221_0": {
+      "original_lines": [
+        "今それどころじゃないのよー"
+      ],
+      "translated_lines": [
+        "我现在没工夫搭理你啊——"
+      ]
+    },
+    "12/282_0": {
+      "original_lines": [
+        "あんたといい、妹様といい",
+        "今日は厄日だわ！"
+      ],
+      "translated_lines": [
+        "妹妹大人正闹腾，你还来添乱",
+        "今天真是倒霉到家了！"
+      ]
+    }
+  }
+}

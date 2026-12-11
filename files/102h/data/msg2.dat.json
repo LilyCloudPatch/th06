@@ -1,0 +1,225 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th06_102h",
+  "resource": "data/msg2.dat",
+  "entries": {
+    "0/60_0": {
+      "original_lines": [
+        "この湖こんなに広かったかしら？"
+      ],
+      "translated_lines": [
+        "这湖原本有这么大吗？"
+      ]
+    },
+    "0/61_0": {
+      "original_lines": [
+        "霧で見通しが悪くて困ったわ。"
+      ],
+      "translated_lines": [
+        "雾蒙蒙的根本看不清远处啊。"
+      ]
+    },
+    "0/62_0": {
+      "original_lines": [
+        "もしかして私って方向音痴？"
+      ],
+      "translated_lines": [
+        "难不成我是路痴？"
+      ]
+    },
+    "0/92_0": {
+      "original_lines": [
+        "道に迷うは、妖精の所為なの"
+      ],
+      "translated_lines": [
+        "迷失方向，是妖精在作怪哦"
+      ]
+    },
+    "0/92_h1_0": {
+      "original_lines": [
+        "湖上の氷精　　　 ",
+        "チルノ　　　　　"
+      ],
+      "translated_lines": [
+        "湖上的冰精",
+        "琪露诺"
+      ]
+    },
+    "0/93_0": {
+      "original_lines": [
+        "あらそう？、じゃ、案内して？",
+        "ここら辺に島があったでしょ？"
+      ],
+      "translated_lines": [
+        "是吗？那，你来带个路？",
+        "这附近应该有座岛吧？"
+      ]
+    },
+    "0/94_0": {
+      "original_lines": [
+        "あんた、ちったぁ驚きなさいよ",
+        "目の前に強敵がいるのよ？"
+      ],
+      "translated_lines": [
+        "你倒是惊讶一点好不好？",
+        "一个强敌正拦在你面前呢"
+      ]
+    },
+    "0/95_0": {
+      "original_lines": [
+        "標的？",
+        "こいつはびっくりだぁね"
+      ],
+      "translated_lines": [
+        "枪靶？",
+        "这可真是令人吃惊"
+      ]
+    },
+    "0/96_0": {
+      "original_lines": [
+        "ふざけやがって～"
+      ],
+      "translated_lines": [
+        "竟敢笑话咱～"
+      ]
+    },
+    "0/97_0": {
+      "original_lines": [
+        "あんたなんて、英吉利牛と一緒に",
+        "冷凍保存してやるわ！！"
+      ],
+      "translated_lines": [
+        "你这家伙，就该和英吉利牛肉一起",
+        "冷冻保存！！"
+      ]
+    },
+    "1/60_0": {
+      "original_lines": [
+        "ああ、冷えてきたわ"
+      ],
+      "translated_lines": [
+        "哎呀，越来越冷了"
+      ]
+    },
+    "1/60_1": {
+      "original_lines": [
+        "冷房病になっちゃうわ"
+      ],
+      "translated_lines": [
+        "这样会得空调病的"
+      ]
+    },
+    "10/60_0": {
+      "original_lines": [
+        "島は確かこの辺だったような気が",
+        "するが・・・"
+      ],
+      "translated_lines": [
+        "我记得小岛是在",
+        "这边来着吧……"
+      ]
+    },
+    "10/61_0": {
+      "original_lines": [
+        "もしかして移動してるのか？"
+      ],
+      "translated_lines": [
+        "难不成还长腿跑了？"
+      ]
+    },
+    "10/62_0": {
+      "original_lines": [
+        "それにしても・・・"
+      ],
+      "translated_lines": [
+        "话说回来……"
+      ]
+    },
+    "10/63_0": {
+      "original_lines": [
+        "おおよそ夏だぜ",
+        "なんでこんなに冷えるんだ？"
+      ],
+      "translated_lines": [
+        "差不多都夏天了吧",
+        "为啥还这么冷啊？"
+      ]
+    },
+    "10/93_0": {
+      "original_lines": [
+        "もう二度と陸には上がらせないよ！"
+      ],
+      "translated_lines": [
+        "咱要让你再也上不了岸！"
+      ]
+    },
+    "10/93_h1_0": {
+      "original_lines": [
+        "湖上の氷精　　　 ",
+        "チルノ　　　　　"
+      ],
+      "translated_lines": [
+        "湖上的冰精",
+        "琪露诺"
+      ]
+    },
+    "10/94_0": {
+      "original_lines": [
+        "あんたね。寒いのは"
+      ],
+      "translated_lines": [
+        "这么冷是你在捣鬼吧。"
+      ]
+    },
+    "10/95_0": {
+      "original_lines": [
+        "暑いよりはいいでしょ？"
+      ],
+      "translated_lines": [
+        "总比大热天要好吧？"
+      ]
+    },
+    "10/96_0": {
+      "original_lines": [
+        "寒い奴"
+      ],
+      "translated_lines": [
+        "好一个冷场高手"
+      ]
+    },
+    "10/97_0": {
+      "original_lines": [
+        "それはなにか違う・・・"
+      ],
+      "translated_lines": [
+        "这说法怎么感觉不太对……"
+      ]
+    },
+    "10/98_0": {
+      "original_lines": [
+        "いっぱいいっぱいなんだろ？"
+      ],
+      "translated_lines": [
+        "吃不消了吧？"
+      ]
+    },
+    "11/60_0": {
+      "original_lines": [
+        "ああ、半袖じゃ体に悪いわ"
+      ],
+      "translated_lines": [
+        "唉，只穿短袖容易着凉啊"
+      ]
+    },
+    "11/61_0": {
+      "original_lines": [
+        "早く、お茶でも出してくれるお屋敷",
+        "探そう、っと"
+      ],
+      "translated_lines": [
+        "走喽",
+        "赶紧找户人家讨茶喝"
+      ]
+    }
+  }
+}

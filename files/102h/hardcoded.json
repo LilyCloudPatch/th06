@@ -1,0 +1,79 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th06_102h",
+  "resource": "lilypatch/th06/hardcoded",
+  "entries": {
+    "window-title": {
+      "original_lines": [
+        "東方紅魔郷　～ the Embodiment of Scarlet Devil"
+      ],
+      "translated_lines": [
+        "东方红魔乡　～ the Embodiment of Scarlet Devil"
+      ]
+    },
+    "bomb-reimu-a": {
+      "original_lines": [
+        "霊符「夢想封印」"
+      ],
+      "translated_lines": [
+        "灵符「梦想封印」"
+      ]
+    },
+    "bomb-reimu-b": {
+      "original_lines": [
+        "夢符「封魔陣」"
+      ],
+      "translated_lines": [
+        "梦符「封魔阵」"
+      ]
+    },
+    "bomb-marisa-a": {
+      "original_lines": [
+        "魔符「スターダストレヴァリエ」"
+      ],
+      "translated_lines": [
+        "魔符「Stardust Reverie」(星尘幻想)"
+      ]
+    },
+    "bomb-marisa-b": {
+      "original_lines": [
+        "恋符「マスタースパーク」"
+      ],
+      "translated_lines": [
+        "恋符「Master Spark」(极限火花)"
+      ]
+    },
+    "stats-reimu-a": {
+      "original_lines": [
+        "博麗 霊夢 (霊)"
+      ],
+      "translated_lines": [
+        "博丽灵梦 (灵)　"
+      ]
+    },
+    "stats-reimu-b": {
+      "original_lines": [
+        "博麗 霊夢 (夢)"
+      ],
+      "translated_lines": [
+        "博丽灵梦 (梦)　"
+      ]
+    },
+    "stats-marisa-a": {
+      "original_lines": [
+        "霧雨 魔理沙 (魔)"
+      ],
+      "translated_lines": [
+        "雾雨魔理沙 (魔)"
+      ]
+    },
+    "stats-marisa-b": {
+      "original_lines": [
+        "霧雨 魔理沙 (恋)"
+      ],
+      "translated_lines": [
+        "雾雨魔理沙 (恋)"
+      ]
+    }
+  }
+}

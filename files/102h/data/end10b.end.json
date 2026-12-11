@@ -1,0 +1,54 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th06_102h",
+  "resource": "data/end10b.end",
+  "entries": {
+    "8": {
+      "original_lines": [
+        "　　薄暗い、森の中",
+        "　　森はいつまでも明るさを取り戻すことは無かった"
+      ],
+      "translated_lines": [
+        "　　森林之中，一片昏暗。",
+        "　　这座森林始终没有取回原本的明媚。"
+      ]
+    },
+    "12": {
+      "original_lines": [
+        "魔理沙　「くそー、悔しいなぁ",
+        "　　　　　あんな奴にしてやられるなんて私らしくないわ」"
+      ],
+      "translated_lines": [
+        "魔理沙　「可恶——好不甘心呀",
+        "　　　　　我怎么会败给那种家伙呢」"
+      ]
+    },
+    "15": {
+      "original_lines": [
+        "魔理沙　「とか言って見るテスト」"
+      ],
+      "translated_lines": [
+        "魔理沙　「嘿，我就这么一说试试」"
+      ]
+    },
+    "18": {
+      "original_lines": [
+        "　　薄暗い夏。陽射しの当たらない日はまだ続きそうである",
+        "　　"
+      ],
+      "translated_lines": [
+        "　　今年的夏天格外昏暗，放晴的日子恐怕还很遥远。"
+      ]
+    },
+    "21": {
+      "original_lines": [
+        "　　ＢＡＤ　ＥＮＤＩＮＧ　Ｎｏ．２",
+        "　　ノーマル以上でノーコンティニュークリアを目指そう！"
+      ],
+      "translated_lines": [
+        "　　BAD　ENDING　No.2",
+        "　　争取不续关打通Normal及更高难度吧！"
+      ]
+    }
+  }
+}
